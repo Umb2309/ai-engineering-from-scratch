@@ -1,0 +1,5 @@
+device,precision,seconds
+Laptop CPU,fp32,6.049
+Colab CPU,fp32,2.7708
+Colab T4 GPU,fp32,0.0682
+Colab T4 GPU,fp16,0.0089

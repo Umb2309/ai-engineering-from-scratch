@@ -5,4 +5,4 @@
 
 # Compiled build output: can be rebuilt from source
 *.exe
-*.pdb
+*.pdb.ipynb_checkpoints/
