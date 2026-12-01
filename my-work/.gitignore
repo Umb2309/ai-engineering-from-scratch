@@ -5,4 +5,7 @@
 
 # Compiled build output: can be rebuilt from source
 *.exe
-*.pdb.ipynb_checkpoints/
+*.pdb
+
+# Jupyter autosave backups
+.ipynb_checkpoints/
